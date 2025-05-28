@@ -7,7 +7,7 @@ Objetivo: Criar uma versão funcional e modular de um jogo de plataforma comum c
 
 Descrição Detalhada do Projeto
 
-# O que é Platman?
+# 1.1 O que é Platman?
 
 Platman é um jogo de plataforma genérico onde você guia o personagem, Platman, para os objetivos das respectivas fases, o jogo se baseia em elementos de vários outros jogos como Mario e algumas mecânicas do jogo "Hollow Knight" que por mais que não tenha foco em plataformas, o jogo apresenta elementos
 de jogos de plataforma.
