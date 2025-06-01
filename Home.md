@@ -45,7 +45,7 @@ Display de pontuação, vidas restantes e timer.
 
 Telas de início, pausa e game over.
 
-Extras:
+### Extras:
 
 Efeitos sonoros (pulo, morte, derrota de inimigos, fim de nível).
 
