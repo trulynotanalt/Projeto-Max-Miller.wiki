@@ -5,7 +5,7 @@ Descrição: Implementação um jogo de plataforma em que o jogador controla Pla
 
 Objetivo: Criar uma versão funcional e modular de um jogo de plataforma comum com recursos fundamentais (movimentação, coleta de itens, inimigos, níveis) e que permita melhorias e expansões futuras.
 
-Descrição Detalhada do Projeto
+# Descrição Detalhada do Projeto
 
 # 1.1 O que é Platman?
 
