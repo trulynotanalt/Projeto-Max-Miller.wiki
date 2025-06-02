@@ -31,6 +31,10 @@ Queda e gravidade .
 
 Detecção de colisões com inimigos e objetos.
 
+Movimentação em escada.
+
+Leitura de escrituras em pedras antigas.
+
 Inimigos e Obstáculos:
 
 Inimigos com padrões de movimentação.
