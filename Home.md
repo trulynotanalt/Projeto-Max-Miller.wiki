@@ -1,7 +1,7 @@
 # Visão Geral
 
 Tecnología Utilizada: Python + Pygame
-Descrição: Implementação um jogo de plataforma em que o jogador controla Platman, um ser , que deve atravessar diversos níveis,  e derrotar inimigos enquanto tenta chegar ao objetivo.
+Descrição: Implementação um jogo de plataforma em que o jogador controla Platman, um ser , que deve atravessar diversos níveis,  e derrotar inimigos enquanto tenta chegar ao objetivo, o qual seria salvar "Pedro", seu amigo.
 
 Objetivo: Criar uma versão funcional e modular de um jogo de plataforma comum com recursos fundamentais (movimentação, coleta de itens, inimigos, níveis) e que permita melhorias e expansões futuras.
 
@@ -21,37 +21,37 @@ dando assim, o nome de homem-plataforma, pois o jogo se baseia em plataformas.
 
 Movimentação:
 
-Movimentação lateral (esquerda e direita).
+Movimentação lateral (esquerda e direita). (OK)
 
-Pulo (com variação de altura dependendo do tempo pressionado).
+Pulo (com variação de altura dependendo do tempo pressionado). (OK)
 
-Queda e gravidade .
+Queda e gravidade . (OK)
 
 ### Interações:
 
-Detecção de colisões com inimigos e objetos.
+Detecção de colisões com inimigos e objetos. (OK)
 
-Movimentação em escada.
+Movimentação em escada. (Em desenvolvimento)
 
-Leitura de escrituras em pedras antigas.
+Leitura de escrituras em pedras antigas. (Em desenvolvimento)
 
 Inimigos e Obstáculos:
 
-Inimigos com padrões de movimentação.
+Inimigos com padrões de movimentação. (OK)
 
-Obstáculos como buracos, plataformas móveis e espinhos.
+Obstáculos como buracos, plataformas móveis e espinhos. (Ok, Em desenvolvimento, Em desenvolvimento)
 
 ### Interface Gráfica:
 
-Renderização dos níveis com tiles gráficos.
+Renderização dos níveis com tiles gráficos. (OK)
 
-Display de pontuação, vidas restantes e timer.
+Display de pontuação, vidas restantes e timer. (Em desenvolvimento, Em desenvolvimento, Em desenvolvimento)
 
-Telas de início, pausa e game over.
+Telas de início, pausa e tela de morte. (OK, Em desenvolvimento, OK)
 
 ### Extras:
 
-Efeitos sonoros (pulo, morte, derrota de inimigos, fim de nível).
+Efeitos sonoros (pulo, morte, derrota de inimigos, fim de nível, atravessar portal). (Em desenvolvimento)
 
 Música tema em fundo.
 
@@ -62,11 +62,12 @@ Sistema de níveis com aumentos de dificuldade progressiva.
 
 Platman/ 
 
-├── main.py             # Ponto de entrada (inicialização do jogo)       
-├── game.py             # Lógica principal (estado do jogo, loop principal)         
+├── principal.py             # Ponto de entrada (inicialização do jogo)       
+├── tela.py             # Lógica principal (estado do jogo, loop principal)         
 ├── player.py           # Definição e lógica de do player        
-├── enemies.py          # Definição e comportamento dos inimigos        
-├── level.py            # Gerenciamento dos níveis e tiles       
+├── inimigo.py          # Definição e comportamento dos inimigos        
+├── portao.py            # Gerenciamento dos níveis e tiles       
+├── constants.py        # Constantes (cores, tamanhos)   
 ├── constants.py        # Constantes (cores, tamanhos)     
 ├── ui/                 # Interface do usuário       
 │   ├── render.py       # Renderização gráfica (Pygame)         
