@@ -57,6 +57,8 @@ Música tema em fundo.
 
 Sistema de níveis com aumentos de dificuldade progressiva.
 
+Easter Egg. (Em Desenvolvimento)
+
 # 2.2 Arquitetura do Código
 
 
@@ -79,31 +81,31 @@ Platman/
 
 ## Etapa 1: Protótipo Básico (Mês 1-2)
 
-Configuração do ambiente (Python 3.11.9, Pygame 2.6.1+).
+Configuração do ambiente (Python 3.11.9, Pygame 2.6.1+). (OK)
 
-Estrutura inicial do projeto (módulos principais).
+Estrutura inicial do projeto (módulos principais). (OK)
 
-Implementação do motor de movimentação de Platman (sem interações).
+Implementação do motor de movimentação de Platman. (OK)
 
 ## Etapa 2: Lógica do Jogo (Mês 3-4)
 
-Implementação de coleta de  power-ups.
+Implementação de coleta de  power-ups. (Em Desenvolvimento)
 
-Lógica de inimigos e interações.
+Lógica de inimigos e interações. (OK, Em Desenvolvimento)
 
-Detecção de colisões e sistema de game over.
+Detecção de colisões e Tela de Morte. (OK)
 
 ## Etapa 3: Polimento (Mês 5-6)
 
-Menus e telas auxiliares (pausa/game over).
+Menus e telas auxiliares. (OK, Em Desenvolvimento) 
 
-Sistema de níveis com aumento de dificuldade.
+Sistema de aumento de dificuldade. (OK)
 
-Efeitos sonoros e música de fundo.
+Efeitos sonoros e música de fundo. (Em Desenvolvimento) 
 
 ## Etapa 4: Testes e Entrega Final (Mês 7-8)
 
-Testes de jogabilidade e feedback dos usuários.
+Testes de jogabilidade e feedback dos usuários. (OK)
 
 Correção de bugs e otimizações de performance.
 
@@ -114,5 +116,15 @@ Documentação final (README.md + comentários no código).
 
 pygame 2.6.1
 python 3.11.9
+
+# 5. Elementos Que não Aparecerão no Jogo
+
+Cutscenes.
+
+Barras de Vida.
+
+Contadores de Morte.
+
+Aumento de velocidade do personagem pela tecla (SHIFT).
 
 
