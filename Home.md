@@ -125,6 +125,6 @@ Barras de Vida.
 
 Contadores de Morte.
 
-Aumento de velocidade do personagem pela tecla (SHIFT).
+Aumento da velocidade do personagem pela tecla (SHIFT).
 
 
