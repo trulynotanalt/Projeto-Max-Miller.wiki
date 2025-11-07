@@ -123,7 +123,7 @@ Cutscenes.
 
 Barras de Vida.
 
-Contadores de Morte.
+Contadores de Morte e Vida.
 
 Aumento da velocidade do personagem pela tecla (SHIFT).
 
