@@ -66,15 +66,10 @@ Platman/
 
 ├── principal.py             # Ponto de entrada (inicialização do jogo)       
 ├── tela.py             # Lógica principal (estado do jogo, loop principal)         
-├── player.py           # Definição e lógica de do player        
+├── player.py           # Definição e lógica do player        
 ├── inimigo.py          # Definição e comportamento dos inimigos        
-├── portao.py            # Gerenciamento dos níveis e tiles       
-├── constants.py        # Constantes (cores, tamanhos)   
-├── constants.py        # Constantes (cores, tamanhos)     
-├── ui/                 # Interface do usuário       
-│   ├── render.py       # Renderização gráfica (Pygame)         
-│   └── sounds.py       # Gerenciamento de áudio
-
+├── portao.py            # Gerenciamento das fases       
+├── config.py        # Gerenciamento das configurações 
     
     
 # 3. Etapas de Entrega (Cronograma Detalhado)
