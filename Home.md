@@ -110,7 +110,7 @@ Documentação final (README.md + comentários no código).
 # 4. Requisitos Técnicos
 
 pygame 2.6.1
-python 3.11.9
+python 3.13
 
 # 5. Elementos Que não Aparecerão no Jogo
 
