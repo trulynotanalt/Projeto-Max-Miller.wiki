@@ -70,15 +70,13 @@ Platman/
 ├── inimigo.py          # Definição e comportamento dos inimigos        
 ├── portao.py            # Gerenciamento das fases       
 ├── config.py        # Gerenciamento das configurações
-
 ├── pulo.py        # Gerenciamento do pulo duplo e aéreo
-
 ├── voz_comando.py        # Gerenciamento dos comandos de voz
-
 ├── fases.py        # Gerenciamento das fases e posicionamento das plataformas/inimigos
-
 ├── plataformas.py        # Criação e manipulação das plataformas    
-    
+/boss
+/sons_musicas
+/sprites
 # 3. Etapas de Entrega (Cronograma Detalhado)
 
 ## Etapa 1: Protótipo Básico (Mês 1-2)
