@@ -1,7 +1,7 @@
 # Visão Geral
 
 Tecnología Utilizada: Python + Pygame
-Descrição: Implementação um jogo de plataforma em que o jogador controla Platman, um ser , que deve atravessar diversos níveis,  e derrotar inimigos enquanto tenta chegar ao objetivo, o qual seria salvar "Pedro", seu amigo.
+Descrição: Implementação um jogo de plataforma em que o jogador controla Platman, um ser , que deve atravessar um nível,  e derrotar inimigos enquanto tenta chegar ao objetivo, o qual seria salvar "Platwoman", sua amiga.
 
 Objetivo: Criar uma versão funcional e modular de um jogo de plataforma comum com recursos fundamentais (movimentação, coleta de itens, inimigos, níveis) e que permita melhorias e expansões futuras.
 
@@ -31,33 +31,33 @@ Queda e gravidade . (OK)
 
 Detecção de colisões com inimigos e objetos. (OK)
 
-Movimentação em escada. (Em desenvolvimento)
+Movimentação em escada. (Removido)
 
-Leitura de escrituras em pedras antigas. (Em desenvolvimento)
+Leitura de escrituras em pedras antigas. (Removido)
 
 Inimigos e Obstáculos:
 
 Inimigos com padrões de movimentação. (OK)
 
-Obstáculos como buracos, plataformas móveis e espinhos. (Ok, Em desenvolvimento, Em desenvolvimento)
+Obstáculos como buracos, plataformas móveis e espinhos. (Ok, Removido, Removido)
 
 ### Interface Gráfica:
 
 Renderização dos níveis com tiles gráficos. (OK)
 
-Display de pontuação, vidas restantes e timer. (Em desenvolvimento, Em desenvolvimento, Em desenvolvimento)
+Display de pontuação, vidas restantes e timer. (Removido, Removido, OK)
 
-Telas de início, pausa e tela de morte. (OK, Em desenvolvimento, OK)
+Telas de início, pausa e tela de morte. (OK, OK , OK)
 
 ### Extras:
 
-Efeitos sonoros (pulo, morte, derrota de inimigos, fim de nível, atravessar portal). (Em desenvolvimento)
+Efeitos sonoros (pulo, morte, derrota de inimigos, fim de nível, atravessar portal). (OK)
 
-Música tema em fundo.
+Música tema em fundo. (OK)
 
-Sistema de níveis com aumentos de dificuldade progressiva.
+Sistema de níveis com aumentos de dificuldade progressiva. (Removido)
 
-Easter Egg. (Em Desenvolvimento)
+Easter Egg. (OK)
 
 # 2.2 Arquitetura do Código
 
@@ -69,8 +69,11 @@ Platman/
 ├── player.py           # Definição e lógica do player        
 ├── inimigo.py          # Definição e comportamento dos inimigos        
 ├── portao.py            # Gerenciamento das fases       
-├── config.py        # Gerenciamento das configurações 
-    
+├── config.py        # Gerenciamento das configurações
+├── pulo.py        # Gerenciamento do pulo duplo e aéreo
+├── voz_comando.py        # Gerenciamento dos comandos de voz
+├── fases.py        # Gerenciamento das fases e posicionamento das plataformas/inimigos
+├── plataformas.py        # Criação e manipulação das plataformas    
     
 # 3. Etapas de Entrega (Cronograma Detalhado)
 
@@ -121,5 +124,9 @@ Barras de Vida.
 Contadores de Morte e Vida.
 
 Aumento da velocidade do personagem pela tecla (SHIFT).
+
+Sistema de conversa.
+
+Plataformas móveis e Inimigos de longo alcance.
 
 
