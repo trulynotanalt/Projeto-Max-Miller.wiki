@@ -97,7 +97,7 @@ Detecção de colisões e Tela de Morte. (OK)
 
 Menus e telas auxiliares. (OK, OK) 
 
-Sistema de aumento de dificuldade. (OK)
+Sistema de aumento de dificuldade. (Removido)
 
 Efeitos sonoros e música de fundo. (OK) 
 
@@ -105,9 +105,9 @@ Efeitos sonoros e música de fundo. (OK)
 
 Testes de jogabilidade e feedback dos usuários. (OK)
 
-Correção de bugs e otimizações de performance.
+Correção de bugs e otimizações de performance. (OK)
 
-Documentação final (README.md + comentários no código).
+Documentação final (README.md + comentários no código). (Não usado)
 
 
 # 4. Requisitos Técnicos
