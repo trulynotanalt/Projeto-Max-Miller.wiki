@@ -79,7 +79,7 @@ Platman/
 
 ## Etapa 1: Protótipo Básico (Mês 1-2)
 
-Configuração do ambiente (Python 3.11.9, Pygame 2.6.1+). (OK)
+Configuração do ambiente (Python 3.13, Pygame 2.6.1+). (OK) (OBS: Houve alterações no Python usado para atender ao comando de voz, a versão a ser usada deve ser o 3.13)
 
 Estrutura inicial do projeto (módulos principais). (OK)
 
@@ -87,19 +87,19 @@ Implementação do motor de movimentação de Platman. (OK)
 
 ## Etapa 2: Lógica do Jogo (Mês 3-4)
 
-Implementação de coleta de  power-ups. (Em Desenvolvimento)
+Implementação de coleta de  power-ups. (OK)
 
-Lógica de inimigos e interações. (OK, Em Desenvolvimento)
+Lógica de inimigos e interações. (OK, Removido)
 
 Detecção de colisões e Tela de Morte. (OK)
 
 ## Etapa 3: Polimento (Mês 5-6)
 
-Menus e telas auxiliares. (OK, Em Desenvolvimento) 
+Menus e telas auxiliares. (OK, OK) 
 
 Sistema de aumento de dificuldade. (OK)
 
-Efeitos sonoros e música de fundo. (Em Desenvolvimento) 
+Efeitos sonoros e música de fundo. (OK) 
 
 ## Etapa 4: Testes e Entrega Final (Mês 7-8)
 
