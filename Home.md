@@ -89,7 +89,7 @@ Implementação do motor de movimentação de Platman. (OK)
 
 Implementação de coleta de  power-ups. (OK)
 
-Lógica de inimigos e interações. (OK, Removido)
+Lógica de inimigos e interações. (OK, OK)
 
 Detecção de colisões e Tela de Morte. (OK)
 
